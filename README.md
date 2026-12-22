@@ -43,7 +43,8 @@ Tyumen_road_safety/
 │   ├── 10_routing_robustness.ipynb   # 300 пар точек, интервалы эффекта маршрута, устойчивость к выбросам R_rel
 │   └── 11_spatial_cv.ipynb           # пространственная кросс-валидация, перенос город ↔ загород
 ├── app/                              # Streamlit-прототип (app.py, routing.py)
-├── outputs/                          # графики и таблицы результатов
+├── outputs/                          # графики (fig_*.png)
+├── results/                          # таблицы результатов (CSV) по ноутбукам 03–11
 ├── data/                             # (пусто) см. раздел «Данные»
 ├── requirements.txt
 └── README.md
